@@ -1,0 +1,44 @@
+# ShelfYourYear
+
+> Every book you read this year on one poster: as a shelf, a stack or to color in. Type your list or load it from your reading app. Free to design, print as PDF.
+
+- Add your books: One line per book. Or load the table your reading app exports.
+- Choose the look: Shelf, stack or coloring page, five color worlds, sorted by color, author or thickness.
+- Print and hang: As a PDF from US Letter to 24 × 36 inches, plus your reading list to file away.
+
+## Prices
+- Reading year poster: €9.90 (One poster in your size and the reading list, as PDF)
+
+Orders are not open yet. Designing and the preview are free.
+
+## Questions
+
+### How do my books get onto the poster?
+Write title, author, pages and stars on one line per book, separated by semicolons. Only the title is required. Many reading apps also export your books as a CSV table. This page reads it directly.
+
+### Can I pick a single year?
+Yes. If the table contains reading dates, you choose the year afterwards.
+
+### How many books fit?
+Up to 200. With many books the spines get narrower, so a larger size is worth it.
+
+### Why are some books thicker?
+If you enter the page count, it sets the thickness of the spine. Without it, all books are equally thick.
+
+### Can I use it as a reading goal for the new year?
+Yes. Enter how many empty books you want on the shelf. Write the title on an empty spine each time you finish a book.
+
+### Does the poster show the real covers?
+No. Covers are protected. All spines are original drawings, only title and author come from you.
+
+### Is my reading list uploaded?
+No. It stays in your browser. “Save list” stores it as a file on your device so you can continue later.
+
+### Is it a good gift?
+For people who read a lot, yes. All you need is their list of books. It also suits book clubs and school classes.
+
+## Languages
+- English: https://nameyourframe.github.io/shelfyouryear/
+- Deutsch: https://nameyourframe.github.io/shelfyouryear/de.html
+- Español: https://nameyourframe.github.io/shelfyouryear/es.html
+- Français: https://nameyourframe.github.io/shelfyouryear/fr.html
